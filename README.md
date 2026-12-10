@@ -12,7 +12,7 @@ Mientras más cerca está el obstáculo, más rápido pita.
 
 - Giovany Landeros Sánchez: librería del sensor HC-SR04
 - Jonathan Abraham Carbajal Sandoval: librería del buzzer
-- Sandra Joseline Garcia Nova
+- Sandra Nova García
 
 ## Estructura
 
@@ -20,9 +20,11 @@ Mientras más cerca está el obstáculo, más rápido pita.
 src/
   hcsr04.h / hcsr04.c   Librería del sensor ultrasónico
   buzzer.h / buzzer.c   Librería del buzzer
+  leds.h / leds.c       Librería de los LEDs
 examples/
   SensorEjemplo/        Ejemplo de la librería del sensor
   BuzzerEjemplo/        Ejemplo de la librería del buzzer
+  LedsEjemplo/          Ejemplo de la librería de LEDs
 ```
 
 ## Conexiones
@@ -57,4 +59,5 @@ En el programa principal se incluye el `.c` de cada librería
 #use delay(clock=16000000)
 #include "src/hcsr04.c"
 #include "src/buzzer.c"
+#include "src/leds.c"
 ```
