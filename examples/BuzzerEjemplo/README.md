@@ -35,9 +35,9 @@ un buzzer en un bastón con sensor de proximidad.
 
 ## Software
 
-- MPLAB X IDE.
-- Compilador XC8.
+- CCS PIC C Compiler.
 - Lenguaje C.
+- Microcontrolador PIC18F4550.
 
 ## Estado del proyecto
 
