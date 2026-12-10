@@ -12,7 +12,7 @@ Mientras más cerca está el obstáculo, más rápido pita.
 
 - Giovany Landeros Sánchez: librería del sensor HC-SR04
 - Jonathan Abraham Carbajal Sandoval: librería del buzzer
-- Sandra Nova García
+- Sandra Joseline Garcia Nova
 
 ## Estructura
 
