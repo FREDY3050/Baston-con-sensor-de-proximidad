@@ -1,19 +1,21 @@
-#include <xc.h>
-#include "../../src/buzzer.h"
+#include <18F4550.h>
 
 // Frecuencia provisional de 8 MHz
-#define _XTAL_FREQ 8000000UL
+#use delay(clock=8000000)
+#use standard_io(C)
 
-void main(void)
+#include "../../src/buzzer.c"
+
+void main()
 {
     Buzzer_Init();
 
-    while (1)
+    while (TRUE)
     {
         Buzzer_On();
-        __delay_ms(500);
+        delay_ms(500);
 
         Buzzer_Off();
-        __delay_ms(500);
+        delay_ms(500);
     }
 }
