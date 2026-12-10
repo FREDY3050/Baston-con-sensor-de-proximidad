@@ -1,7 +1,4 @@
-//==============================================================
-//  hcsr04.c - Funciones de la libreria del sensor HC-SR04
-//  Autor: Giovany Landeros Sanchez
-//==============================================================
+
 #ifndef HCSR04_C
 #define HCSR04_C
 
