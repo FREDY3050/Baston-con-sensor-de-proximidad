@@ -1,16 +1,4 @@
-//==============================================================
-//  hcsr04.h - Libreria del sensor ultrasonico HC-SR04
-//  Proyecto: Baston con sensor de proximidad (PIC18F4550, CCS C)
-//  Autor: Giovany Landeros Sanchez
-//
-//  IMPORTANTE: mide bien solo con el PIC a 16 MHz (cristal externo,
-//  #use delay(clock=16000000)). Usa el Timer1 a 1 us por cuenta.
-//  Con otra frecuencia la distancia sale mal.
-//
-//  Los pines se pueden cambiar definiendo HCSR04_TRIG y
-//  HCSR04_ECHO antes de incluir esta libreria.
-//==============================================================
-#ifndef HCSR04_H
+
 #define HCSR04_H
 
 #ifndef HCSR04_TRIG
