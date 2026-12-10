@@ -1,25 +1,21 @@
-#include <xc.h>
 #include "buzzer.h"
 
-// Configuracion del buzzer en RC2 (Pin 17)
-#define BUZZER_TRIS TRISCbits.TRISC2
-#define BUZZER_PIN LATCbits.LATC2
+#define BUZZER_PIN PIN_C2
 
 // Inicializar el buzzer
 void Buzzer_Init(void)
 {
-    BUZZER_PIN = 0;
-    BUZZER_TRIS = 0;
+    output_low(BUZZER_PIN);
 }
 
 // Encender el buzzer
 void Buzzer_On(void)
 {
-    BUZZER_PIN = 1;
+    output_high(BUZZER_PIN);
 }
 
 // Apagar el buzzer
 void Buzzer_Off(void)
 {
-    BUZZER_PIN = 0;
+    output_low(BUZZER_PIN);
 }
